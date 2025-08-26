@@ -5,9 +5,10 @@ import { GeistMono } from 'geist/font/mono';
 import './globals.css';
 
 export const metadata: Metadata = {
-	title: 'v0 App',
-	description: 'Created with v0',
-	generator: 'v0.app',
+	title: 'Email Subject Line Tester',
+	description:
+		'Analyze and improve your email subject lines to avoid spam filters.',
+	generator: 'React, Next.js, Tailwind CSS',
 };
 
 export default function RootLayout({
